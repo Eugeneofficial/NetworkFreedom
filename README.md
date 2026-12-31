@@ -7,7 +7,15 @@
 - [Releases](https://github.com/Eugeneofficial/NetworkFreedom/releases/latest) — актуальный APK.
 - Имя ассета релиза: `NetworkFreedom-X.Y.Z.apk`.
 
-Текущий релиз: [v1.3.0](https://github.com/Eugeneofficial/NetworkFreedom/releases/tag/v1.3.0) с `NetworkFreedom-1.3.0.apk`.
+Текущий релиз: [v1.4.0](https://github.com/Eugeneofficial/NetworkFreedom/releases/tag/v1.4.0) с `NetworkFreedom-1.4.0.apk`.
+
+## Что нового в 1.4.0
+
+- **Новогодний режим:** снег на главной, гирлянда, Дед Мороз, кот-пасхалка, снеговик-лоадер, праздничная иконка и звук подарка. Включается автоматически с 25 декабря по 14 января или вручную; отключается одним переключателем.
+- **Подарки:** с 31 декабря по 14 января, один подарок в день — темы, украшения ёлки, реплики и шутки. Без рекламы, покупок и сети.
+- **Темы:** «Зимняя» и секретный режим «4PDA Edition» с оригинальной форумной стилизацией.
+- **Path Detective:** пошаговая проверка сайта: DNS, IPv4/IPv6, TCP, TLS, HTTP, сертификат, тайминги и копирование отчёта.
+- **Совместимость:** установка поверх 1.3.0 сохраняет профили, журнал, baseline, телеметрию, настройки и историю скорости. Package и ключ подписи не менялись.
 
 ## Встроенные обновления
 
@@ -37,13 +45,13 @@
 Пример для следующей версии (замените версию и файл):
 
 ```powershell
-gh release create v1.3.1 dist\NetworkFreedom-1.3.1.apk `
+gh release create v1.4.1 dist\NetworkFreedom-1.4.1.apk `
   --repo Eugeneofficial/NetworkFreedom `
-  --title "Network Freedom 1.3.1" `
-  --notes-file docs\RELEASE_NOTES_1.3.1.md
+  --title "Network Freedom 1.4.1" `
+  --notes-file docs\RELEASE_NOTES_1.4.1.md
 ```
 
-После публикации приложение 1.3.0 увидит новый релиз и предложит обновление.
+После публикации установленная предыдущая версия увидит новый релиз и предложит обновление.
 
 ## Подпись и исходники
 
